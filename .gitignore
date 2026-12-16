@@ -1,0 +1,12 @@
+# Personal notes, PDFs, and generated outputs
+archive/
+notes.txt
+flashcards.txt
+*_flashcards.txt
+*_preview.html
+*.pdf
+
+# Environment variables and Python cache
+.env
+__pycache__/
+*.py[cod]
